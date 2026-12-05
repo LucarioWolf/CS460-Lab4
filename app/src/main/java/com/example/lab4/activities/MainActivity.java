@@ -33,21 +33,32 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        //Set binding onto the view elements
         binding= ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
+
         preferenceManager = new PreferenceManager(getApplicationContext());
         loadUserDetails();
         getToken();
         setListeners();
     }
 
+    /**
+     * A helper function that sets listeners onto the UI elements
+     */
     public void setListeners(){
+        //Makes the user to sign out
         binding.imageSignOut.setOnClickListener(v->signOut());
 
+        //make a user enter a chat with another user
         binding.fabNewChat.setOnClickListener(v ->
                 startActivity((new Intent(getApplicationContext(), UserActivity.class))));
     }
 
+    /**
+     * Shows the user's data onto the view
+     */
     private void loadUserDetails(){
         binding.textName.setText(preferenceManager.getString((Constants.KEY_NAME)));
 
@@ -65,10 +76,17 @@ public class MainActivity extends AppCompatActivity {
         Toast.makeText(getApplicationContext(), message, Toast.LENGTH_SHORT).show();
     }
 
+    /**
+     * A helper function to get the token of the user that signed in
+     */
     private void getToken(){
         FirebaseMessaging.getInstance().getToken().addOnSuccessListener(this::updateToken);
     }
 
+    /**
+     * Create a new token to the new user whenever they login onto the app
+     * @param token The newly created token string
+     */
     private void updateToken(String token){
         FirebaseFirestore database = FirebaseFirestore.getInstance();
         DocumentReference documentReference = database.collection(Constants.KEY_COLLECTION_USERS)
@@ -78,6 +96,9 @@ public class MainActivity extends AppCompatActivity {
                 .addOnFailureListener(e -> showToast("Unable to update Token"));
     }
 
+    /**
+     * Let the user sign out of the app.
+     */
     private void signOut(){
         showToast("Signing out...");
         FirebaseFirestore database = FirebaseFirestore.getInstance();
