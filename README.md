@@ -1,20 +1,19 @@
 YouTube Video:
-https://youtu.be/7z4FEcwe0eA
+https://youtu.be/OsqnTWJHy44
 
 Screenshots:
 
-Sign-Up Error Screenshot:
-<img width="946" height="757" alt="SignUp_Toast_Screenshot" src="https://github.com/user-attachments/assets/510b85d7-e083-4112-9228-100c24ebf924" />
+Registration Screenshot
+<img width="1082" height="1071" alt="Registation_Screenshot" src="https://github.com/user-attachments/assets/7098ef54-75df-49fe-ae09-8ea43abf0688" />
 
-Sign-Up UI Screenshot
-<img width="1526" height="862" alt="SignUp_Screenshot" src="https://github.com/user-attachments/assets/1099c864-d0b8-4b69-9e72-64721c188004" />
+Send Message Screenshot
+<img width="1032" height="1001" alt="Send_Message_Screenshot" src="https://github.com/user-attachments/assets/0183fa42-3932-4608-b248-2af41d96dcbd" />
 
-Success Sign-In Screenshot:
-<img width="456" height="744" alt="SignIn_Success_Screenshot" src="https://github.com/user-attachments/assets/a510c131-80ba-4aec-8ff4-0176aa483e1f" />
+Message Back Screenshot:
+<img width="1056" height="1070" alt="Message_Back_Screenshot" src="https://github.com/user-attachments/assets/28c386a4-fd90-4df8-9fdc-505bd9ddd56b" />
 
 Icon Screenshot:
-<img width="1021" height="856" alt="Icon_Screenshot" src="https://github.com/user-attachments/assets/26ff0432-fab9-405a-8c71-382d629f8009" />
+<img width="1052" height="1076" alt="Icon_Screenshot" src="https://github.com/user-attachments/assets/23408e28-59e7-4733-a436-745e8c97fcca" />
 
 Firebase Screenshot
-<img width="1534" height="862" alt="Firebase_Screenshot" src="https://github.com/user-attachments/assets/fe85195b-46e0-48bb-8031-f44c03605595" />
-
+<img width="1912" height="922" alt="Database_Screenshot" src="https://github.com/user-attachments/assets/05136587-decc-43af-9608-405ef4c44584" />
