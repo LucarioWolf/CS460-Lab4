@@ -39,12 +39,13 @@ public class MainActivity extends AppCompatActivity {
         loadUserDetails();
         getToken();
         setListeners();
-
-
     }
 
     public void setListeners(){
         binding.imageSignOut.setOnClickListener(v->signOut());
+
+        binding.fabNewChat.setOnClickListener(v ->
+                startActivity((new Intent(getApplicationContext(), UserActivity.class))));
     }
 
     private void loadUserDetails(){
